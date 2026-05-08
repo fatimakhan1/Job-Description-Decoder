@@ -23,10 +23,7 @@ mode = st.select_slider(
 )
 
 PROMPTS = {
-    "Surface Read": """You are a career advisor. Give a straightforward summary
-of what this job description is asking for. What is the role, who are they
-looking for, and what will the person actually be doing day to day.
-Keep it simple and clear.""",
+    "Surface Read": """Just read this JD and tell what they want.""",
 
     "Read Between the Lines": """You are a career advisor who has written and
 analysed thousands of job descriptions. Decode what the posting is really
